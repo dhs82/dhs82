@@ -7,8 +7,8 @@
   AI 기능을 서비스에 연결할 때는 입력 계약, 검증, 장애 상황까지 함께 살핍니다.</p>
 
   <a href="#toolbox">기술</a> ·
-  <a href="#featured-project">대표 프로젝트</a> ·
-  <a href="#more-work">다른 작업</a>
+  <a href="#projects">프로젝트</a> ·
+  <a href="#more-work">SSAFY 프로젝트</a>
 </div>
 
 ---
@@ -36,47 +36,59 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 <a id="featured-project"></a>
-## Featured project
+<a id="projects"></a>
 
-### 🍽️ [Mealfit — 대학 급식 수요 예측 서비스](https://github.com/dhs82/Mealfit)
+## 프로젝트
 
-메뉴와 학기별 학생 수를 관리하고, 예측 모델이 계산한 식사 비율을 예상 식수 인원으로 연결하는 웹 애플리케이션입니다.
+각 GIF를 누르면 해당 프로젝트 README의 **실행 화면**으로 이동합니다.
 
-| 문제에서 구현까지 | 제가 맡은 일 |
-| --- | --- |
-| 식단·인원 데이터를 함께 관리 | React 화면과 AppSync·DynamoDB 데이터 흐름 통합 |
-| 예측을 웹 서비스에서 사용 | Python 추론 코드를 Lambda 서비스로 분리하고 API 연결 |
-| 변경을 검증 가능한 형태로 유지 | 기능 단위 프론트 구조, 모델 체크섬, 테스트·GitHub Actions 정리 |
+### 급식과 주거 서비스
 
-<p align="center">
-  <a href="https://github.com/dhs82/Mealfit">
-    <img src="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/dashboard.png" alt="Mealfit 대시보드 로컬 데모 화면" width="88%" />
-  </a>
-  <br />
-  <sub>Mealfit 로컬 데모 화면 · 이미지 클릭 시 프로젝트 README로 이동</sub>
-</p>
+[Mealfit 실행 화면](https://github.com/dhs82/Mealfit#screenshots) · [maru_home 실행 화면](https://github.com/dhs82/maru_home#screenshots) · [petjari 실행 화면](https://github.com/dhs82/petjari#screenshots)
 
-<p>
-  <a href="https://github.com/dhs82/Mealfit#features"><strong>기능 보기 →</strong></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/dhs82/Mealfit#screenshots"><strong>화면 보기 →</strong></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/dhs82/Mealfit#architecture"><strong>구조 보기 →</strong></a>
-</p>
+#### [Mealfit · 대학 급식 식수 예측](https://github.com/dhs82/Mealfit)
+
+식수 예측 모델을 급식 관리 화면에 연결해, 식단과 총인원으로 끼니별 예상 식수를 계산하도록 구현했습니다.
+
+<a href="https://github.com/dhs82/Mealfit#screenshots"><img src="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif" alt="Mealfit 실행 화면으로 이동 · 점심 식단과 총인원으로 예상 식수를 계산하는 시연" width="480" /></a>
+
+#### [maru_home · 맞춤 주거 매물 추천](https://github.com/dhs82/maru_home)
+
+관심 매물과 최근 본 매물을 바탕으로 후보를 추천하는 API와 추천 근거를 보여주는 화면을 구현했습니다.
+
+<a href="https://github.com/dhs82/maru_home#screenshots"><img src="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif" alt="maru_home 실행 화면으로 이동 · 전세 매물로 추천을 좁히고 점수 계산 내역을 확인하는 시연" width="480" /></a>
+
+#### [petjari · 반려동물 동반 주거 탐색](https://github.com/dhs82/petjari)
+
+반려동물 동반 조건과 적합도 기준을 정의하고, 가중치에 따라 매물 순위가 달라지는지 검증했습니다.
+
+<a href="https://github.com/dhs82/petjari#screenshots"><img src="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif" alt="petjari 실행 화면으로 이동 · 산책 환경의 가중치를 높여 추천 순위가 바뀌는 시연" width="480" /></a>
 
 <a id="more-work"></a>
-## More work
-
-| 프로젝트 | 문제와 접근 | 제 역할 |
-| --- | --- | --- |
-| **MARU** · 접근성 중심 주거 플랫폼 | 생활 조건을 반영한 매물 비교와 DB 근거 기반 상권 설명 | 인증·추천·지도·이미지 저장, SQL RAG, AWS 배포 |
-| **Petjari** · 반려동물 주거 플랫폼 | 허용 정책의 충돌과 미확인 정보를 구분하는 도메인 전환 | 펫 도메인 계약 정의·검수, 코드·문서 전환, AI 협업 결과 검증 |
 
 ### 삼성 청년 SW·AI 아카데미(SSAFY) 프로젝트
 
 아래 세 팀 프로젝트는 소스 코드의 외부 반출이 금지되어 있어, GitHub에는 설계 문서와 기능 시연을 공개했습니다.
 
 [ssafari 실행 화면](https://github.com/dhs82/ssafari#screenshots) · [StockMoa 실행 화면](https://github.com/dhs82/StockMoa#screenshots) · [Jobis 실행 화면](https://github.com/dhs82/Jobis#screenshots)
+
+#### [ssafari · 멀티플레이 아레나 게임](https://github.com/dhs82/ssafari)
+
+경기방마다 첫 상태 전송 시점을 달리해, 일곱 방의 전송이 세 프레임에 나뉘도록 개선했습니다.
+
+<a href="https://github.com/dhs82/ssafari#screenshots"><img src="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif" alt="ssafari 실행 화면으로 이동 · Unity에서 계산한 일곱 경기방의 첫 전송 예정 시점을 보여주는 시연" width="480" /></a>
+
+#### [StockMoa · 기업 공시 질의응답](https://github.com/dhs82/StockMoa)
+
+기업명이 모호하면 되묻고, 후속 질문에도 같은 기업의 공시에서 근거를 찾는 기능을 구현했습니다.
+
+<a href="https://github.com/dhs82/StockMoa#screenshots"><img src="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif" alt="StockMoa 실행 화면으로 이동 · 기업명을 확인하고 배당 공시의 근거를 찾아 후속 질문에 답하는 시연" width="480" /></a>
+
+#### [Jobis · 채용 지원서 자동 입력](https://github.com/dhs82/Jobis)
+
+공고에서 자동 입력을 맡길 PC를 선택하고 지원 과정을 7단계로 확인하는 화면을 구현했습니다.
+
+<a href="https://github.com/dhs82/Jobis#screenshots"><img src="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif" alt="Jobis 실행 화면으로 이동 · 공고와 PC를 선택한 뒤 예시 지원서의 자동 입력 결과를 제출 직전까지 검토하는 시연" width="480" /></a>
 
 ---
 
