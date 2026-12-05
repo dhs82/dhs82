@@ -67,13 +67,16 @@
 <a id="more-work"></a>
 ## More work
 
-아래 작업은 현재 코드 저장소가 비공개인 프로젝트의 **소개 요약**입니다.
-
 | 프로젝트 | 문제와 접근 | 제 역할 |
 | --- | --- | --- |
 | **MARU** · 접근성 중심 주거 플랫폼 | 생활 조건을 반영한 매물 비교와 DB 근거 기반 상권 설명 | 인증·추천·지도·이미지 저장, SQL RAG, AWS 배포 |
 | **Petjari** · 반려동물 주거 플랫폼 | 허용 정책의 충돌과 미확인 정보를 구분하는 도메인 전환 | 펫 도메인 계약 정의·검수, 코드·문서 전환, AI 협업 결과 검증 |
 
+### 삼성 청년 SW·AI 아카데미(SSAFY) 프로젝트
+
+아래 세 팀 프로젝트는 소스 코드의 외부 반출이 금지되어 있어, GitHub에는 설계 문서와 기능 시연을 공개했습니다.
+
+[ssafari 실행 화면](https://github.com/dhs82/ssafari#screenshots) · [StockMoa 실행 화면](https://github.com/dhs82/StockMoa#screenshots) · [Jobis 실행 화면](https://github.com/dhs82/Jobis#screenshots)
 
 ---
 
