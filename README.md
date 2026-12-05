@@ -9,7 +9,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 <a id="toolbox"></a>
 <details>
-<summary>사용 기술</summary>
+<summary>사용 기술 자세히 보기</summary>
 
 **Backend & data**
 
@@ -37,31 +37,31 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ## 프로젝트에서 맡은 일
 
-이름을 누르면 저장소가, 미리보기를 누르면 실행 화면이 열립니다.
+오른쪽 GIF를 누르면 각 프로젝트의 실행 화면을 크게 볼 수 있습니다.
 
 ### 급식과 주거 서비스
 
 <table>
   <tr>
-    <td width="720">
-      <a href="https://github.com/dhs82/Mealfit"><img src="assets/mealfit.svg" alt="" width="20" align="absmiddle"></a>&nbsp; <strong><a href="https://github.com/dhs82/Mealfit">Mealfit</a></strong><br>
-      급식 메뉴로 끼니별 예상 식수를 계산하는 모델을 연동했습니다.
+    <td width="735">
+      <img src="assets/mealfit.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/Mealfit">Mealfit</a></strong> &nbsp;<sub>대학 급식</sub><br>
+      끼니별 예상 식수를 계산하는 모델과 급식 관리 화면 연동
     </td>
-    <td align="center"><a href="https://github.com/dhs82/Mealfit#screenshots"><img src="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif" alt="Mealfit 실행 화면으로 이동 · 점심 식단과 총인원으로 예상 식수를 계산하는 시연" width="112"></a></td>
+    <td align="center"><a href="https://github.com/dhs82/Mealfit#screenshots"><img src="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif" alt="Mealfit 실행 화면으로 이동 · 점심 식단과 총인원으로 예상 식수를 계산하는 시연" width="92"></a></td>
   </tr>
   <tr>
-    <td width="720">
-      <a href="https://github.com/dhs82/maru_home"><img src="assets/maru_home.svg" alt="" width="20" align="absmiddle"></a>&nbsp; <strong><a href="https://github.com/dhs82/maru_home">maru_home</a></strong><br>
-      관심 매물과 조회 이력으로 집을 추천하는 API를 만들었습니다.
+    <td width="735">
+      <img src="assets/maru_home.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/maru_home">maru_home</a></strong> &nbsp;<sub>주거 추천</sub><br>
+      관심 매물과 조회 이력을 반영한 맞춤 추천 API 개발
     </td>
-    <td align="center"><a href="https://github.com/dhs82/maru_home#screenshots"><img src="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif" alt="maru_home 실행 화면으로 이동 · 전세 매물로 추천을 좁히고 점수 계산 내역을 확인하는 시연" width="112"></a></td>
+    <td align="center"><a href="https://github.com/dhs82/maru_home#screenshots"><img src="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif" alt="maru_home 실행 화면으로 이동 · 전세 매물로 추천을 좁히고 점수 계산 내역을 확인하는 시연" width="92"></a></td>
   </tr>
   <tr>
-    <td width="720">
-      <a href="https://github.com/dhs82/petjari"><img src="assets/petjari.svg" alt="" width="20" align="absmiddle"></a>&nbsp; <strong><a href="https://github.com/dhs82/petjari">petjari</a></strong><br>
-      반려동물 동반 조건을 정의하고 매물의 적합도 순위를 검증했습니다.
+    <td width="735">
+      <img src="assets/petjari.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/petjari">petjari</a></strong> &nbsp;<sub>반려동물 주거</sub><br>
+      반려동물 동반 조건 설계와 매물 적합도 순위 검증
     </td>
-    <td align="center"><a href="https://github.com/dhs82/petjari#screenshots"><img src="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif" alt="petjari 실행 화면으로 이동 · 산책 환경의 가중치를 높여 추천 순위가 바뀌는 시연" width="112"></a></td>
+    <td align="center"><a href="https://github.com/dhs82/petjari#screenshots"><img src="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif" alt="petjari 실행 화면으로 이동 · 산책 환경의 가중치를 높여 추천 순위가 바뀌는 시연" width="92"></a></td>
   </tr>
 </table>
 
@@ -73,24 +73,24 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 <table>
   <tr>
-    <td width="720">
-      <a href="https://github.com/dhs82/ssafari"><img src="assets/ssafari.svg" alt="" width="20" align="absmiddle"></a>&nbsp; <strong><a href="https://github.com/dhs82/ssafari">ssafari</a></strong><br>
-      게임 서버에서 방마다 첫 상태를 보내는 시점을 분산했습니다.
+    <td width="735">
+      <img src="assets/ssafari.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/ssafari">ssafari</a></strong> &nbsp;<sub>아레나 게임</sub><br>
+      여러 경기방의 첫 상태 전송을 서로 다른 프레임에 분산
     </td>
-    <td align="center"><a href="https://github.com/dhs82/ssafari#screenshots"><img src="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif" alt="ssafari 실행 화면으로 이동 · Unity에서 계산한 일곱 경기방의 첫 전송 예정 시점을 보여주는 시연" width="112"></a></td>
+    <td align="center"><a href="https://github.com/dhs82/ssafari#screenshots"><img src="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif" alt="ssafari 실행 화면으로 이동 · Unity에서 계산한 일곱 경기방의 첫 전송 예정 시점을 보여주는 시연" width="92"></a></td>
   </tr>
   <tr>
-    <td width="720">
-      <a href="https://github.com/dhs82/StockMoa"><img src="assets/stockmoa.svg" alt="" width="20" align="absmiddle"></a>&nbsp; <strong><a href="https://github.com/dhs82/StockMoa">StockMoa</a></strong><br>
-      후속 질문에도 같은 기업의 공시에서 답변 근거를 찾도록 구현했습니다.
+    <td width="735">
+      <img src="assets/stockmoa.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/StockMoa">StockMoa</a></strong> &nbsp;<sub>공시 분석</sub><br>
+      기업 공시에서 답변 근거를 찾고 후속 질문의 대상 기업 연결
     </td>
-    <td align="center"><a href="https://github.com/dhs82/StockMoa#screenshots"><img src="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif" alt="StockMoa 실행 화면으로 이동 · 기업명을 확인하고 배당 공시의 근거를 찾아 후속 질문에 답하는 시연" width="112"></a></td>
+    <td align="center"><a href="https://github.com/dhs82/StockMoa#screenshots"><img src="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif" alt="StockMoa 실행 화면으로 이동 · 기업명을 확인하고 배당 공시의 근거를 찾아 후속 질문에 답하는 시연" width="92"></a></td>
   </tr>
   <tr>
-    <td width="720">
-      <a href="https://github.com/dhs82/Jobis"><img src="assets/jobis.svg" alt="" width="20" align="absmiddle"></a>&nbsp; <strong><a href="https://github.com/dhs82/Jobis">Jobis</a></strong><br>
-      지원서를 입력할 PC를 고르고 진행 상황을 7단계로 보는 화면을 만들었습니다.
+    <td width="735">
+      <img src="assets/jobis.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/Jobis">Jobis</a></strong> &nbsp;<sub>채용 지원</sub><br>
+      지원서 입력을 맡길 PC 선택 기능과 7단계 진행 화면 개발
     </td>
-    <td align="center"><a href="https://github.com/dhs82/Jobis#screenshots"><img src="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif" alt="Jobis 실행 화면으로 이동 · 공고와 PC를 선택한 뒤 예시 지원서의 자동 입력 결과를 제출 직전까지 검토하는 시연" width="112"></a></td>
+    <td align="center"><a href="https://github.com/dhs82/Jobis#screenshots"><img src="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif" alt="Jobis 실행 화면으로 이동 · 공고와 PC를 선택한 뒤 예시 지원서의 자동 입력 결과를 제출 직전까지 검토하는 시연" width="92"></a></td>
   </tr>
 </table>
