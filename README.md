@@ -141,9 +141,3 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 </td></tr>
 </table>
 <br clear="all">
-
-<a id="more-work"></a>
-
-### 삼성 청년 SW·AI 아카데미(SSAFY) 프로젝트
-
-[ssafari 실행 화면](https://github.com/dhs82/ssafari#screenshots) · [StockMoa 실행 화면](https://github.com/dhs82/StockMoa#screenshots) · [Jobis 실행 화면](https://github.com/dhs82/Jobis#screenshots)
