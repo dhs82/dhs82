@@ -10,9 +10,55 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <a id="toolbox"></a>
 ## 사용 기술
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<table>
+  <tr>
+    <th align="left" width="100">백엔드</th>
+    <td>
+      <img alt="Java" title="ssafari · 로그인 재시도를 위한 계정 API 수정" src="https://img.shields.io/badge/Java-195560?style=flat&amp;logo=openjdk&amp;logoColor=white">
+      <img alt="Spring Boot" title="maru_home · 맞춤 매물 추천 API 구현" src="https://img.shields.io/badge/Spring%20Boot-195560?style=flat&amp;logo=springboot&amp;logoColor=white">
+      <img alt="Spring Security" title="maru_home · JWT 인증과 카카오 로그인 연동" src="https://img.shields.io/badge/Spring%20Security-195560?style=flat&amp;logo=springsecurity&amp;logoColor=white">
+      <img alt="MyBatis" title="maru_home · JDBC 쿼리를 MyBatis XML로 이관" src="https://img.shields.io/badge/MyBatis-195560?style=flat">
+      <img alt="MySQL" title="maru_home · 상권 분석에 필요한 데이터 조회" src="https://img.shields.io/badge/MySQL-195560?style=flat&amp;logo=mysql&amp;logoColor=white">
+      <img alt="FastAPI" title="StockMoa · 공시 질의응답과 인용 번호 검증" src="https://img.shields.io/badge/FastAPI-195560?style=flat&amp;logo=fastapi&amp;logoColor=white">
+      <img alt="MongoDB" title="StockMoa · 저장된 기업 공시에서 답변 근거 조회" src="https://img.shields.io/badge/MongoDB-195560?style=flat&amp;logo=mongodb&amp;logoColor=white">
+      <img alt="GraphQL" title="Mealfit · 식단과 식수 예측 데이터의 스키마 구성" src="https://img.shields.io/badge/GraphQL-195560?style=flat&amp;logo=graphql&amp;logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <th align="left" width="100">프론트엔드</th>
+    <td>
+      <img alt="React" title="Mealfit · 끼니별 식수 예측 결과를 웹 화면에 연결" src="https://img.shields.io/badge/React-325b88?style=flat&amp;logo=react&amp;logoColor=white">
+      <img alt="Vue.js" title="maru_home · 맞춤 매물 추천 화면 구현 / petjari · 반려동물 조건과 추천 화면의 동작 검수" src="https://img.shields.io/badge/Vue.js-325b88?style=flat&amp;logo=vuedotjs&amp;logoColor=white">
+      <img alt="Next.js" title="Jobis · 공고에서 7단계 지원 진행 화면으로 연결" src="https://img.shields.io/badge/Next.js-325b88?style=flat&amp;logo=nextdotjs&amp;logoColor=white">
+      <img alt="TypeScript" title="Jobis · 진행 상태가 갱신돼도 펼친 항목을 유지" src="https://img.shields.io/badge/TypeScript-325b88?style=flat&amp;logo=typescript&amp;logoColor=white">
+      <img alt="Electron" title="Jobis · 데스크톱 앱에서 현재 PC를 식별해 웹에 전달" src="https://img.shields.io/badge/Electron-325b88?style=flat&amp;logo=electron&amp;logoColor=white">
+      <img alt="Unity (C#)" title="ssafari · 게임 클라이언트의 로그인 재시도 처리" src="https://img.shields.io/badge/Unity%20(C%23)-325b88?style=flat&amp;logo=unity&amp;logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <th align="left" width="100">AI</th>
+    <td>
+      <img alt="Python" title="Mealfit · 식수 예측 모델을 호출하는 추론 서비스 구현" src="https://img.shields.io/badge/Python-65518a?style=flat&amp;logo=python&amp;logoColor=white">
+      <img alt="scikit-learn" title="Mealfit · 학습된 랜덤 포레스트 모델을 식수 예측 서비스에 연동" src="https://img.shields.io/badge/scikit--learn-65518a?style=flat&amp;logo=scikitlearn&amp;logoColor=white">
+      <img alt="PyTorch" title="Mealfit · 임베딩을 사용하는 모델의 추론 연동" src="https://img.shields.io/badge/PyTorch-65518a?style=flat&amp;logo=pytorch&amp;logoColor=white">
+      <img alt="SQL RAG" title="maru_home · SQL 조회 결과를 근거로 상권 분석 답변 생성" src="https://img.shields.io/badge/SQL%20RAG-65518a?style=flat">
+      <img alt="LightGBM" title="maru_home · 뉴스 기반 가격 예측에서 CatBoost와 결과 결합" src="https://img.shields.io/badge/LightGBM-65518a?style=flat">
+      <img alt="CatBoost" title="maru_home · 뉴스 기반 가격 예측에서 LightGBM과 결과 결합" src="https://img.shields.io/badge/CatBoost-65518a?style=flat">
+    </td>
+  </tr>
+  <tr>
+    <th align="left" width="100">인프라</th>
+    <td>
+      <img alt="AWS Lambda" title="Mealfit · 식수 예측 서비스를 컨테이너로 배포" src="https://img.shields.io/badge/AWS%20Lambda-80512d?style=flat">
+      <img alt="Amazon S3" title="maru_home · 매물 이미지 업로드와 정적 파일 배포" src="https://img.shields.io/badge/Amazon%20S3-80512d?style=flat">
+      <img alt="CloudFront" title="maru_home · Vue 정적 파일 배포" src="https://img.shields.io/badge/CloudFront-80512d?style=flat">
+      <img alt="Elastic Beanstalk" title="maru_home · API와 AI 서비스 분리 배포" src="https://img.shields.io/badge/Elastic%20Beanstalk-80512d?style=flat">
+      <img alt="Amazon RDS" title="maru_home · MySQL을 애플리케이션 서버와 분리" src="https://img.shields.io/badge/Amazon%20RDS-80512d?style=flat">
+      <img alt="Docker" title="Mealfit · 모델과 의존성을 독립 컨테이너로 패키징" src="https://img.shields.io/badge/Docker-80512d?style=flat&amp;logo=docker&amp;logoColor=white">
+      <img alt="GitHub Actions" title="Mealfit · 웹과 예측 서비스의 검사 자동화" src="https://img.shields.io/badge/GitHub%20Actions-80512d?style=flat&amp;logo=githubactions&amp;logoColor=white">
+    </td>
+  </tr>
+</table>
 
 <a id="featured-project"></a>
 <a id="projects"></a>
