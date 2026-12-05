@@ -62,7 +62,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <tr><td>
 <p>
 <strong>01.&nbsp; <a href="https://github.com/dhs82/maru_home"><img src="assets/maru_home.svg" alt="" width="20" align="absmiddle">&nbsp; maru_home</a></strong> &nbsp;<sub>주거 추천</sub><br>
-관심 매물과 조회 이력 기반 추천 API 개발
+추천 매물과 점수 내역을 제공하는 API 개발
 </p>
 <picture>
   <source media="(min-width: 1280px)" width="382" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
@@ -82,7 +82,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <tr><td>
 <p>
 <strong>02.&nbsp; <a href="https://github.com/dhs82/Jobis"><img src="assets/jobis.svg" alt="" width="20" align="absmiddle">&nbsp; Jobis</a></strong> &nbsp;<sub>채용 지원</sub><br>
-입력용 PC 선택과 7단계 진행 화면 개발
+지원서 입력용 PC 식별과 7단계 진행 화면 개발
 </p>
 <picture>
   <source media="(min-width: 1280px)" width="382" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
@@ -103,7 +103,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <tr><td>
 <p>
 <strong>03.&nbsp; <a href="https://github.com/dhs82/StockMoa"><img src="assets/stockmoa.svg" alt="" width="20" align="absmiddle">&nbsp; StockMoa</a></strong> &nbsp;<sub>공시 분석</sub><br>
-공시 근거 검색과 후속 질문 처리
+공시 답변의 인용 검증과 원문 연결 구현
 </p>
 <picture>
   <source media="(min-width: 1280px)" width="382" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
@@ -123,7 +123,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <tr><td>
 <p>
 <strong>04.&nbsp; <a href="https://github.com/dhs82/Mealfit"><img src="assets/mealfit.svg" alt="" width="20" align="absmiddle">&nbsp; Mealfit</a></strong> &nbsp;<sub>대학 급식</sub><br>
-끼니별 식수 예측 모델과 웹 화면 연동
+식단별 예상 식사 인원을 보여주도록 모델 연동
 </p>
 <picture>
   <source media="(min-width: 1280px)" width="382" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
@@ -144,7 +144,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <tr><td>
 <p>
 <strong>05.&nbsp; <a href="https://github.com/dhs82/ssafari"><img src="assets/ssafari.svg" alt="" width="20" align="absmiddle">&nbsp; ssafari</a></strong> &nbsp;<sub>아레나 게임</sub><br>
-경기방별 첫 상태 전송 시점 분산
+7개 경기방의 첫 상태 전송을 3개 프레임에 분산
 </p>
 <picture>
   <source media="(min-width: 1280px)" width="382" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
@@ -164,7 +164,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <tr><td>
 <p>
 <strong>06.&nbsp; <a href="https://github.com/dhs82/petjari"><img src="assets/petjari.svg" alt="" width="20" align="absmiddle">&nbsp; petjari</a></strong> &nbsp;<sub>반려동물 주거</sub><br>
-동반 조건 설계와 매물 적합도 검증
+산책 환경 가중치에 따른 매물 추천 순위 검증
 </p>
 <picture>
   <source media="(min-width: 1280px)" width="382" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
