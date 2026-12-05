@@ -40,93 +40,69 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 GIF를 누르면 해당 프로젝트의 실행 화면이 열립니다.
 
 <table align="left">
-<tr><td width="1">
+<tr><td>
 <img src="assets/mealfit.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/Mealfit">Mealfit</a></strong> &nbsp;<sub>대학 급식</sub><br>
 끼니별 식수 예측 모델과 웹 화면 연동<br><br>
 <a href="https://github.com/dhs82/Mealfit#screenshots"><picture>
-  <source media="(max-width: 480px)" width="238" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
-  <source media="(max-width: 749px)" width="285" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
-  <source media="(max-width: 1099px)" width="250" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
-  <source media="(max-width: 1199px)" width="290" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
-  <source media="(max-width: 1279px)" width="340" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
-  <img src="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif" alt="Mealfit 실행 화면으로 이동 · 점심 식단과 총인원으로 예상 식수를 계산하는 시연" width="390">
+  <source srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif 690w" sizes="(min-width: 1280px) 384px, (min-width: 1012px) calc(50vw - 253px), (min-width: 924px) calc(50vw - 221px), (min-width: 768px) 352px, (min-width: 650px) calc(50vw - 75px), (min-width: 460px) 340px, calc(100vw - 110px)">
+  <img src="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif" alt="Mealfit 실행 화면으로 이동 · 점심 식단과 총인원으로 예상 식수를 계산하는 시연">
 </picture></a>
 </td></tr>
 </table>
 
 <table align="left">
-<tr><td width="1">
+<tr><td>
 <img src="assets/maru_home.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/maru_home">maru_home</a></strong> &nbsp;<sub>주거 추천</sub><br>
 관심 매물과 조회 이력 기반 추천 API 개발<br><br>
 <a href="https://github.com/dhs82/maru_home#screenshots"><picture>
-  <source media="(max-width: 480px)" width="238" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
-  <source media="(max-width: 749px)" width="285" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
-  <source media="(max-width: 1099px)" width="250" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
-  <source media="(max-width: 1199px)" width="290" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
-  <source media="(max-width: 1279px)" width="340" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
-  <img src="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif" alt="maru_home 실행 화면으로 이동 · 전세 매물로 추천을 좁히고 점수 계산 내역을 확인하는 시연" width="390">
+  <source srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif 900w" sizes="(min-width: 1280px) 384px, (min-width: 1012px) calc(50vw - 253px), (min-width: 924px) calc(50vw - 221px), (min-width: 768px) 352px, (min-width: 650px) calc(50vw - 75px), (min-width: 460px) 340px, calc(100vw - 110px)">
+  <img src="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif" alt="maru_home 실행 화면으로 이동 · 전세 매물로 추천을 좁히고 점수 계산 내역을 확인하는 시연">
 </picture></a>
 </td></tr>
 </table>
 <br clear="all">
 
 <table align="left">
-<tr><td width="1">
+<tr><td>
 <img src="assets/petjari.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/petjari">petjari</a></strong> &nbsp;<sub>반려동물 주거</sub><br>
 동반 조건 설계와 매물 적합도 검증<br><br>
 <a href="https://github.com/dhs82/petjari#screenshots"><picture>
-  <source media="(max-width: 480px)" width="238" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
-  <source media="(max-width: 749px)" width="285" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
-  <source media="(max-width: 1099px)" width="250" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
-  <source media="(max-width: 1199px)" width="290" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
-  <source media="(max-width: 1279px)" width="340" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
-  <img src="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif" alt="petjari 실행 화면으로 이동 · 산책 환경의 가중치를 높여 추천 순위가 바뀌는 시연" width="390">
+  <source srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif 840w" sizes="(min-width: 1280px) 384px, (min-width: 1012px) calc(50vw - 253px), (min-width: 924px) calc(50vw - 221px), (min-width: 768px) 352px, (min-width: 650px) calc(50vw - 75px), (min-width: 460px) 340px, calc(100vw - 110px)">
+  <img src="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif" alt="petjari 실행 화면으로 이동 · 산책 환경의 가중치를 높여 추천 순위가 바뀌는 시연">
 </picture></a>
 </td></tr>
 </table>
 
 <table align="left">
-<tr><td width="1">
+<tr><td>
 <img src="assets/ssafari.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/ssafari">ssafari</a></strong> &nbsp;<sub>아레나 게임</sub><br>
 경기방별 첫 상태 전송 시점 분산<br><br>
 <a href="https://github.com/dhs82/ssafari#screenshots"><picture>
-  <source media="(max-width: 480px)" width="238" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
-  <source media="(max-width: 749px)" width="285" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
-  <source media="(max-width: 1099px)" width="250" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
-  <source media="(max-width: 1199px)" width="290" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
-  <source media="(max-width: 1279px)" width="340" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
-  <img src="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif" alt="ssafari 실행 화면으로 이동 · Unity에서 계산한 일곱 경기방의 첫 전송 예정 시점을 보여주는 시연" width="390">
+  <source srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif 800w" sizes="(min-width: 1280px) 384px, (min-width: 1012px) calc(50vw - 253px), (min-width: 924px) calc(50vw - 221px), (min-width: 768px) 352px, (min-width: 650px) calc(50vw - 75px), (min-width: 460px) 340px, calc(100vw - 110px)">
+  <img src="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif" alt="ssafari 실행 화면으로 이동 · Unity에서 계산한 일곱 경기방의 첫 전송 예정 시점을 보여주는 시연">
 </picture></a>
 </td></tr>
 </table>
 <br clear="all">
 
 <table align="left">
-<tr><td width="1">
+<tr><td>
 <img src="assets/stockmoa.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/StockMoa">StockMoa</a></strong> &nbsp;<sub>공시 분석</sub><br>
 공시 근거 검색과 후속 질문 처리<br><br>
 <a href="https://github.com/dhs82/StockMoa#screenshots"><picture>
-  <source media="(max-width: 480px)" width="238" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
-  <source media="(max-width: 749px)" width="285" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
-  <source media="(max-width: 1099px)" width="250" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
-  <source media="(max-width: 1199px)" width="290" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
-  <source media="(max-width: 1279px)" width="340" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
-  <img src="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif" alt="StockMoa 실행 화면으로 이동 · 기업명을 확인하고 배당 공시의 근거를 찾아 후속 질문에 답하는 시연" width="390">
+  <source srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif 740w" sizes="(min-width: 1280px) 384px, (min-width: 1012px) calc(50vw - 253px), (min-width: 924px) calc(50vw - 221px), (min-width: 768px) 352px, (min-width: 650px) calc(50vw - 75px), (min-width: 460px) 340px, calc(100vw - 110px)">
+  <img src="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif" alt="StockMoa 실행 화면으로 이동 · 기업명을 확인하고 배당 공시의 근거를 찾아 후속 질문에 답하는 시연">
 </picture></a>
 </td></tr>
 </table>
 
 <table align="left">
-<tr><td width="1">
+<tr><td>
 <img src="assets/jobis.svg" alt="" width="20" align="absmiddle">&nbsp; <strong><a href="https://github.com/dhs82/Jobis">Jobis</a></strong> &nbsp;<sub>채용 지원</sub><br>
 입력용 PC 선택과 7단계 진행 화면 개발<br><br>
 <a href="https://github.com/dhs82/Jobis#screenshots"><picture>
-  <source media="(max-width: 480px)" width="238" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
-  <source media="(max-width: 749px)" width="285" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
-  <source media="(max-width: 1099px)" width="250" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
-  <source media="(max-width: 1199px)" width="290" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
-  <source media="(max-width: 1279px)" width="340" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
-  <img src="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif" alt="Jobis 실행 화면으로 이동 · 공고와 PC를 선택한 뒤 예시 지원서의 자동 입력 결과를 제출 직전까지 검토하는 시연" width="390">
+  <source srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif 900w" sizes="(min-width: 1280px) 384px, (min-width: 1012px) calc(50vw - 253px), (min-width: 924px) calc(50vw - 221px), (min-width: 768px) 352px, (min-width: 650px) calc(50vw - 75px), (min-width: 460px) 340px, calc(100vw - 110px)">
+  <img src="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif" alt="Jobis 실행 화면으로 이동 · 공고와 PC를 선택한 뒤 예시 지원서의 자동 입력 결과를 제출 직전까지 검토하는 시연">
 </picture></a>
 </td></tr>
 </table>
