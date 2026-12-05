@@ -61,7 +61,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ### [<img src="assets/maru_home.svg" alt="" width="20" align="absmiddle"> maru_home](https://github.com/dhs82/maru_home) · 맞춤 매물 추천
 
-관심 매물과 최근 본 매물을 바탕으로 추천 순위를 계산하는 API를 만들고, 점수 내역을 화면에 표시했습니다.
+관심·조회 이력 기반 매물 추천 API 개발
 
 <picture>
   <source media="(min-width: 0px)" width="640" srcset="https://raw.githubusercontent.com/dhs82/maru_home/master/docs/assets/readme/personalized-housing.gif">
@@ -72,7 +72,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ### [<img src="assets/mealfit.svg" alt="" width="20" align="absmiddle"> Mealfit](https://github.com/dhs82/Mealfit) · 대학 급식 수요 예측
 
-식단과 인원을 입력하면 끼니별 예상 식수가 나오도록 예측 모델을 급식 관리 화면에 연결했습니다.
+끼니별 식수 예측 모델과 급식 화면 연동
 
 <picture>
   <source media="(min-width: 0px)" width="440" srcset="https://raw.githubusercontent.com/dhs82/Mealfit/main/docs/images/screenshots/meal-prediction.gif">
@@ -81,7 +81,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ### [<img src="assets/stockmoa.svg" alt="" width="20" align="absmiddle"> StockMoa](https://github.com/dhs82/StockMoa) · 기업 공시 질의응답
 
-기업 공시에서 답변의 근거를 찾고, 후속 질문에서도 같은 기업의 공시를 참조하도록 구현했습니다.
+공시 근거 검색과 후속 질문 처리 구현
 
 <picture>
   <source media="(min-width: 0px)" width="440" srcset="https://raw.githubusercontent.com/dhs82/StockMoa/main/docs/assets/readme/disclosure-follow-up.gif">
@@ -90,7 +90,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ### [<img src="assets/petjari.svg" alt="" width="20" align="absmiddle"> petjari](https://github.com/dhs82/petjari) · 반려동물과 살 집 찾기
 
-반려동물 동반 조건을 설계하고, 선호도에 따라 매물 적합도와 추천 순위가 달라지는지 검증했습니다.
+동반 조건 설계와 매물 적합도 검증
 
 <picture>
   <source media="(min-width: 0px)" width="440" srcset="https://raw.githubusercontent.com/dhs82/petjari/main/docs/assets/readme/pet-fit-weights.gif">
@@ -99,7 +99,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ### [<img src="assets/ssafari.svg" alt="" width="20" align="absmiddle"> ssafari](https://github.com/dhs82/ssafari) · 실시간 아레나 게임
 
-여러 경기방이 동시에 열려도 첫 게임 상태를 한꺼번에 보내지 않도록 방마다 전송 시점을 분산했습니다.
+경기방별 첫 상태 전송 시점 분산
 
 <picture>
   <source media="(min-width: 0px)" width="440" srcset="https://raw.githubusercontent.com/dhs82/ssafari/main/docs/assets/readme/room-snapshot-timing.gif">
@@ -108,7 +108,7 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 
 ### [<img src="assets/jobis.svg" alt="" width="20" align="absmiddle"> Jobis](https://github.com/dhs82/Jobis) · 채용 지원 자동화
 
-지원서를 입력할 PC를 선택하고, 공고별 지원 과정을 7단계로 확인하는 화면을 개발했습니다.
+입력용 PC 선택과 7단계 진행 화면 개발
 
 <picture>
   <source media="(min-width: 0px)" width="440" srcset="https://raw.githubusercontent.com/dhs82/Jobis/main/docs/assets/readme/application-before-submit.gif">
