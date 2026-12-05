@@ -13,43 +13,43 @@ Java와 Spring Boot로 API를 만들고, AI 모델을 웹 서비스에 연결해
 <div>
   <p>
     <strong>백엔드</strong>&emsp;&emsp;&emsp;
-    <img align="absmiddle" height="22" alt="Java" title="ssafari · 로그인 재시도를 위한 계정 API 수정" src="https://img.shields.io/badge/Java-195560?style=flat&amp;logo=openjdk&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Spring Boot" title="maru_home · 맞춤 매물 추천 API 구현" src="https://img.shields.io/badge/Spring%20Boot-195560?style=flat&amp;logo=springboot&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Spring Security" title="maru_home · JWT 인증과 카카오 로그인 연동" src="https://img.shields.io/badge/Spring%20Security-195560?style=flat&amp;logo=springsecurity&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="MyBatis" title="maru_home · JDBC 쿼리를 MyBatis XML로 이관" src="https://img.shields.io/badge/MyBatis-195560?style=flat">
-    <img align="absmiddle" height="22" alt="MySQL" title="maru_home · 상권 분석에 필요한 데이터 조회" src="https://img.shields.io/badge/MySQL-195560?style=flat&amp;logo=mysql&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="FastAPI" title="StockMoa · 공시 질의응답과 인용 번호 검증" src="https://img.shields.io/badge/FastAPI-195560?style=flat&amp;logo=fastapi&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="MongoDB" title="StockMoa · 저장된 기업 공시에서 답변 근거 조회" src="https://img.shields.io/badge/MongoDB-195560?style=flat&amp;logo=mongodb&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="GraphQL" title="Mealfit · 식단과 식수 예측 데이터의 스키마 구성" src="https://img.shields.io/badge/GraphQL-195560?style=flat&amp;logo=graphql&amp;logoColor=white">
+    <img align="absmiddle" height="29" alt="Java" title="ssafari · 로그인 재시도를 위한 계정 API 수정" src="assets/tech/java.svg">
+    <img align="absmiddle" height="29" alt="Spring Boot" title="maru_home · 맞춤 매물 추천 API 구현" src="assets/tech/spring-boot.svg">
+    <img align="absmiddle" height="29" alt="Spring Security" title="maru_home · JWT 인증과 카카오 로그인 연동" src="assets/tech/spring-security.svg">
+    <img align="absmiddle" height="29" alt="MyBatis" title="maru_home · JDBC 쿼리를 MyBatis XML로 이관" src="assets/tech/mybatis.svg">
+    <img align="absmiddle" height="29" alt="MySQL" title="maru_home · 상권 분석에 필요한 데이터 조회" src="assets/tech/mysql.svg">
+    <img align="absmiddle" height="29" alt="FastAPI" title="StockMoa · 공시 질의응답과 인용 번호 검증" src="assets/tech/fastapi.svg">
+    <img align="absmiddle" height="29" alt="MongoDB" title="StockMoa · 저장된 기업 공시에서 답변 근거 조회" src="assets/tech/mongodb.svg">
+    <img align="absmiddle" height="29" alt="GraphQL" title="Mealfit · 식단과 식수 예측 데이터의 스키마 구성" src="assets/tech/graphql.svg">
   </p>
   <p>
     <strong>프론트엔드</strong>&emsp;
-    <img align="absmiddle" height="22" alt="React" title="Mealfit · 끼니별 식수 예측 결과를 웹 화면에 연결" src="https://img.shields.io/badge/React-325b88?style=flat&amp;logo=react&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Vue.js" title="maru_home · 맞춤 매물 추천 화면 구현" src="https://img.shields.io/badge/Vue.js-325b88?style=flat&amp;logo=vuedotjs&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Vite" title="petjari · 로컬 개발 서버의 API 프록시 주소를 환경 변수로 분리" src="https://img.shields.io/badge/Vite-325b88?style=flat&amp;logo=vite&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Next.js" title="Jobis · 공고에서 7단계 지원 진행 화면으로 연결" src="https://img.shields.io/badge/Next.js-325b88?style=flat&amp;logo=nextdotjs&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="TypeScript" title="Jobis · 진행 상태가 갱신돼도 펼친 항목을 유지" src="https://img.shields.io/badge/TypeScript-325b88?style=flat&amp;logo=typescript&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Electron" title="Jobis · 데스크톱 앱에서 현재 PC를 식별해 웹에 전달" src="https://img.shields.io/badge/Electron-325b88?style=flat&amp;logo=electron&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="Unity (C#)" title="ssafari · 게임 클라이언트의 로그인 재시도 처리" src="https://img.shields.io/badge/Unity%20(C%23)-325b88?style=flat&amp;logo=unity&amp;logoColor=white">
+    <img align="absmiddle" height="29" alt="React" title="Mealfit · 끼니별 식수 예측 결과를 웹 화면에 연결" src="assets/tech/react.svg">
+    <img align="absmiddle" height="29" alt="Vue.js" title="maru_home · 맞춤 매물 추천 화면 구현" src="assets/tech/vue-js.svg">
+    <img align="absmiddle" height="29" alt="Vite" title="petjari · 로컬 개발 서버의 API 프록시 주소를 환경 변수로 분리" src="assets/tech/vite.svg">
+    <img align="absmiddle" height="29" alt="Next.js" title="Jobis · 공고에서 7단계 지원 진행 화면으로 연결" src="assets/tech/next-js.svg">
+    <img align="absmiddle" height="29" alt="TypeScript" title="Jobis · 진행 상태가 갱신돼도 펼친 항목을 유지" src="assets/tech/typescript.svg">
+    <img align="absmiddle" height="29" alt="Electron" title="Jobis · 데스크톱 앱에서 현재 PC를 식별해 웹에 전달" src="assets/tech/electron.svg">
+    <img align="absmiddle" height="29" alt="Unity (C#)" title="ssafari · 게임 클라이언트의 로그인 재시도 처리" src="assets/tech/unity-csharp.svg">
   </p>
   <p>
     <strong>AI</strong>&emsp;&emsp;&emsp;&emsp;&emsp;
-    <img align="absmiddle" height="22" alt="Python" title="Mealfit · 식수 예측 모델을 호출하는 추론 서비스 구현" src="https://img.shields.io/badge/Python-65518a?style=flat&amp;logo=python&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="scikit-learn" title="Mealfit · 학습된 랜덤 포레스트 모델을 식수 예측 서비스에 연동" src="https://img.shields.io/badge/scikit--learn-65518a?style=flat&amp;logo=scikitlearn&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="PyTorch" title="Mealfit · 임베딩을 사용하는 모델의 추론 연동" src="https://img.shields.io/badge/PyTorch-65518a?style=flat&amp;logo=pytorch&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="SQL RAG" title="maru_home · SQL 조회 결과를 근거로 상권 분석 답변 생성" src="https://img.shields.io/badge/SQL%20RAG-65518a?style=flat">
-    <img align="absmiddle" height="22" alt="LightGBM" title="maru_home · 뉴스 기반 가격 예측에서 CatBoost와 결과 결합" src="https://img.shields.io/badge/LightGBM-65518a?style=flat">
-    <img align="absmiddle" height="22" alt="CatBoost" title="maru_home · 뉴스 기반 가격 예측에서 LightGBM과 결과 결합" src="https://img.shields.io/badge/CatBoost-65518a?style=flat">
+    <img align="absmiddle" height="29" alt="Python" title="Mealfit · 식수 예측 모델을 호출하는 추론 서비스 구현" src="assets/tech/python.svg">
+    <img align="absmiddle" height="29" alt="scikit-learn" title="Mealfit · 학습된 랜덤 포레스트 모델을 식수 예측 서비스에 연동" src="assets/tech/scikit-learn.svg">
+    <img align="absmiddle" height="29" alt="PyTorch" title="Mealfit · 임베딩을 사용하는 모델의 추론 연동" src="assets/tech/pytorch.svg">
+    <img align="absmiddle" height="29" alt="SQL RAG" title="maru_home · SQL 조회 결과를 근거로 상권 분석 답변 생성" src="assets/tech/sql-rag.svg">
+    <img align="absmiddle" height="29" alt="LightGBM" title="maru_home · 뉴스 기반 가격 예측에서 CatBoost와 결과 결합" src="assets/tech/lightgbm.svg">
+    <img align="absmiddle" height="29" alt="CatBoost" title="maru_home · 뉴스 기반 가격 예측에서 LightGBM과 결과 결합" src="assets/tech/catboost.svg">
   </p>
   <p>
     <strong>인프라</strong>&emsp;&emsp;&emsp;
-    <img align="absmiddle" height="22" alt="AWS Lambda" title="Mealfit · 식수 예측 서비스를 컨테이너로 배포" src="https://img.shields.io/badge/AWS%20Lambda-80512d?style=flat">
-    <img align="absmiddle" height="22" alt="Amazon S3" title="maru_home · 매물 이미지 업로드와 정적 파일 배포" src="https://img.shields.io/badge/Amazon%20S3-80512d?style=flat">
-    <img align="absmiddle" height="22" alt="CloudFront" title="maru_home · Vue 정적 파일 배포" src="https://img.shields.io/badge/CloudFront-80512d?style=flat">
-    <img align="absmiddle" height="22" alt="Elastic Beanstalk" title="maru_home · API와 AI 서비스 분리 배포" src="https://img.shields.io/badge/Elastic%20Beanstalk-80512d?style=flat">
-    <img align="absmiddle" height="22" alt="Amazon RDS" title="maru_home · MySQL을 애플리케이션 서버와 분리" src="https://img.shields.io/badge/Amazon%20RDS-80512d?style=flat">
-    <img align="absmiddle" height="22" alt="Docker" title="Mealfit · 모델과 의존성을 독립 컨테이너로 패키징" src="https://img.shields.io/badge/Docker-80512d?style=flat&amp;logo=docker&amp;logoColor=white">
-    <img align="absmiddle" height="22" alt="GitHub Actions" title="Mealfit · 웹과 예측 서비스의 검사 자동화" src="https://img.shields.io/badge/GitHub%20Actions-80512d?style=flat&amp;logo=githubactions&amp;logoColor=white">
+    <img align="absmiddle" height="29" alt="AWS Lambda" title="Mealfit · 식수 예측 서비스를 컨테이너로 배포" src="assets/tech/aws-lambda.svg">
+    <img align="absmiddle" height="29" alt="Amazon S3" title="maru_home · 매물 이미지 업로드와 정적 파일 배포" src="assets/tech/amazon-s3.svg">
+    <img align="absmiddle" height="29" alt="CloudFront" title="maru_home · Vue 정적 파일 배포" src="assets/tech/cloudfront.svg">
+    <img align="absmiddle" height="29" alt="Elastic Beanstalk" title="maru_home · API와 AI 서비스 분리 배포" src="assets/tech/elastic-beanstalk.svg">
+    <img align="absmiddle" height="29" alt="Amazon RDS" title="maru_home · MySQL을 애플리케이션 서버와 분리" src="assets/tech/amazon-rds.svg">
+    <img align="absmiddle" height="29" alt="Docker" title="Mealfit · 모델과 의존성을 독립 컨테이너로 패키징" src="assets/tech/docker.svg">
+    <img align="absmiddle" height="29" alt="GitHub Actions" title="Mealfit · 웹과 예측 서비스의 검사 자동화" src="assets/tech/github-actions.svg">
   </p>
 </div>
 
