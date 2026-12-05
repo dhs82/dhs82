@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="113" viewBox="0 0 400 113" role="img" aria-labelledby="name">
+  <title id="name">성동현 · 백엔드 및 클라우드 개발자</title>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".25"><stop stop-color="#0d242b"/><stop offset="1" stop-color="#15505a"/></linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#89c9c6" opacity=".35"/></pattern>
+    <clipPath id="frame"><rect width="400" height="113" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="113" fill="url(#field)"/>
+    <rect x="265" width="135" height="113" fill="url(#dots)"/>
+    <g transform="translate(357 37) scale(.58)" stroke-linejoin="round">
+      <g stroke="#87c4c4" fill="none" opacity=".62"><path d="M-65 44l-58 29h-79m256-65 70-35h48"/><circle cx="-202" cy="73" r="3" fill="#acded5"/></g>
+      <g transform="translate(0 42)"><path d="M-73 0 0 -33 73 0 0 33Z" fill="#286373"/><path d="M-73 0 0 33v9l-73-33Z" fill="#193d4d"/><path d="M0 33 73 0v9l-73 33Z" fill="#398598"/></g>
+      <g transform="translate(0 21)"><path d="M-73 0 0 -33 73 0 0 33Z" fill="#49aaa9"/><path d="M-73 0 0 33v9l-73-33Z" fill="#266b76"/><path d="M0 33 73 0v9l-73 33Z" fill="#59babb"/></g>
+      <g transform="translate(0 0)"><path d="M-73 0 0 -33 73 0 0 33Z" fill="#bafaad"/><path d="M-73 0 0 33v9l-73-33Z" fill="#47a68b"/><path d="M0 33 73 0v9l-73 33Z" fill="#75cfa5"/></g>
+      <path d="m-34 0 34-15 34 15-34 15Z" fill="none" stroke="#428876" stroke-width="1.5"/><path d="m-10 0 10-5 10 5-10 5Z" fill="#22545b"/>
+    </g>
+    <rect x="20" y="24" width="16" height="3" rx="1" fill="#bafaad"/>
+    <text x="43" y="29" fill="#bafaad" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" letter-spacing="1.2">DONGHYUN SEONG / PORTFOLIO</text>
+    <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+      <text x="18" y="77" font-size="32" font-weight="bold" fill="#fff">성동현</text>
+      <path d="M130 54v24" stroke="#588689"/>
+      <text x="143" y="74" font-size="18" font-weight="bold" fill="#e4f5f3">백엔드 · 클라우드 개발자</text>
+    </g>
+  </g>
+</svg>
